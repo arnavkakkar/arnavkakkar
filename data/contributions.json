@@ -1,55 +1,27 @@
 {
   "username": "arnavkakkar",
-  "generated_at": "2026-11-28T15:28:29Z",
+  "generated_at": "2026-11-29T15:29:43Z",
   "range": {
-    "start": "2025-11-23",
+    "start": "2025-11-30",
+    "end": "2026-11-29"
+  },
+  "total_contributions": 977,
+  "active_days": 119,
+  "current_streak": {
+    "length": 62,
+    "start": "2026-09-28",
     "end": "2026-11-28"
   },
-  "total_contributions": 976,
-  "active_days": 118,
-  "current_streak": {
-    "length": 61,
-    "start": "2026-09-28",
-    "end": "2026-11-27"
-  },
   "longest_streak": {
-    "length": 61,
+    "length": 62,
     "start": "2026-09-28",
-    "end": "2026-11-27"
+    "end": "2026-11-28"
   },
   "best_day": {
     "date": "2026-10-21",
     "count": 106
   },
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1504,6 +1476,10 @@
     },
     {
       "date": "2026-11-28",
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "count": 0
     }
   ]
